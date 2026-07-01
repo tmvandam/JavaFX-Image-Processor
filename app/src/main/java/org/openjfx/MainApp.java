@@ -15,7 +15,7 @@ public class MainApp extends Application {
 
     @Override
     public void start(Stage stage) throws Exception {
-        Parent root = FXMLLoader.load(getClass().getResource("scene.fxml"));
+        Parent root = FXMLLoader.load(getClass().getResource("main-view.fxml"));
         
         Scene scene = new Scene(root);
         scene.getStylesheets().add(getClass().getResource("styles.css").toExternalForm());
@@ -38,8 +38,8 @@ public class MainApp extends Application {
         stage.getIcons().addAll(appIcon16, appIcon32, appIcon48, appIcon256, appIcon512, appIcon1024);
 
         stage.setTitle("Image Processor (JavaFX and Gradle)");
-        //stage.setScene(scene);
-        stage.setScene(splitScene);
+        stage.setScene(scene);
+        //stage.setScene(splitScene);
         stage.show();
     }
 
