@@ -7,6 +7,7 @@
 <SplitPane dividerPositions="0.3" prefHeight="400" prefWidth="600.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.openjfx.MainViewController">
     <items>
 
+        <fx:include source="tool-pane.fxml"/>
         <!-- Left Pane -->
         <AnchorPane minWidth="100.0">
             <children>
